@@ -1,0 +1,17 @@
+{
+  "name": "webgpu-fluid-simulation",
+  "version": "1.0.0",
+  "description": "WebGPU 流体模拟",
+  "type": "module",
+  "scripts": {
+    "dev": "python -m http.server 8080",
+    "build": "tsc"
+  },
+  "keywords": ["webgpu", "fluid", "simulation"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@webgpu/types": "^0.1.40",
+    "typescript": "^5.4.0"
+  }
+}
